@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Театр клоунады Микос - Москва</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Хэдэр -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">МИКОС</div>
+                <button class="mobile-menu">☰</button>
+                <nav>
+                    <ul>
+                        <li><a href="#about">О театре</a></li>
+                        <li><a href="#history">История</a></li>
+                        <li><a href="#team">Труппа</a></li>
+                        <li><a href="#achievements">Награды</a></li>
+                        <li><a href="#contact">Отзывы</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Театр клоунады МИКОС</h1>
+            <p>Самый эксцентричный театр клоунады России</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">О театре</h2>
+            <div class="about-content">
+                <div class="logo-image">
+                    <img src="https://static.tildacdn.com/tild3238-3138-4330-b461-653763643965/_1___1.png" alt="Логотип театра Микос">
+                </div>
+                <div class="about-text">
+                    <p><strong>«Микос»</strong> – это Московский театр клоунады с многолетней историей, слава о котором распространилась далеко за пределы российской сцены.</p>
+                    <p>О театре говорят, как о «самом эксцентричном театре клоунады России», а артистов театра называют «безумцами, гениально усложняющими простые вещи».</p>
+                    <p>Помимо России, «Микос» также завоевал признание в Европе и Америке.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="history" class="history">
+        <div class="container">
+            <h2 class="section-title">История</h2>
+            <div class="about-content">
+                <div class="history-text">
+                    <p><strong>Первое официальное выступление</strong> театра «Микос» произошло <strong>2 апреля 1991 года</strong> в Киеве на одном из студенческих вечеров.</p>
+                    <p>Художественный руководитель театра <strong>Сергей «Паганель» Давыдов</strong> является одним из самых известных русских клоунов в мире.</p>
+                </div>
+                <div class="logo-image">
+                    <img src="https://kozlovclub.ru/wp-content/files_mf/1572875250%D0%9C%D0%98%D0%9A%D0%9E%D0%A1288.jpg" alt="Артисты театра Микос">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title">Труппа</h2>
+            <div class="team-image">
+                <img src="https://kozlovclub.ru/wp-content/files_mf/1572875250%D0%9C%D0%98%D0%9A%D0%9E%D0%A1288.jpg" alt="Артисты театра Микос">
+            </div>
+            <p style="text-align: center; font-size: 1.1rem; margin-top: 1rem;">
+                Наши артисты - безумцы, гениально усложняющие простые вещи. Каждое выступление - это уникальное шоу, наполненное энергией, юмором и философией клоунады.
+            </p>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Награды и признание</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <h3>Приз Юрия Никулина</h3>
+                    <p>Московский фестиваль клоунов</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Первое место</h3>
+                    <p>Конкурс в Авиньоне</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Приз прессы</h3>
+                    <p>Конкурс в Авиньоне</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Международное признание</h3>
+                    <p>Европа и Америка</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Оставьте отзыв</h2>
+            <form id="feedback-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Ваш email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Ваш отзыв</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Оценка</label>
+                    <div class="rating-group">
+                        <input class="rating-input" type="radio" id="star5" name="rating" value="5">
+                        <label class="rating-label" for="star5">★</label>
+                        <input class="rating-input" type="radio" id="star4" name="rating" value="4">
+                        <label class="rating-label" for="star4">★</label>
+                        <input class="rating-input" type="radio" id="star3" name="rating" value="3">
+                        <label class="rating-label" for="star3">★</label>
+                        <input class="rating-input" type="radio" id="star2" name="rating" value="2">
+                        <label class="rating-label" for="star2">★</label>
+                        <input class="rating-input" type="radio" id="star1" name="rating" value="1">
+                        <label class="rating-label" for="star1">★</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Прикрепить фото</label>
+                    <div class="file-upload-wrapper">
+                        <div class="file-upload-button">
+                            <span>📷 Выбрать файл</span>
+                        </div>
+                        <input type="file" id="file-input" name="attachment" accept="image/*">
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Отправить отзыв</button>
+                <div id="success-message" class="success-message">
+                    Спасибо! Ваш отзыв отправлен.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Театр клоунады МИКОС. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
